@@ -1,4 +1,4 @@
-FROM docker.io/library/traefik:v3.7.16
+FROM docker.io/library/traefik:v3.8.0
 
 ARG BUILD_REV
 ARG BUILD_DATE
